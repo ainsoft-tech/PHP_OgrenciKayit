@@ -170,7 +170,7 @@ include 'config/db.php';
                             <td>
                                 <a href='ogrenci_detay.php?id={$ogrenci['id']}' class='btn btn-info btn-sm'><i class='bi bi-info-circle'></i> Detay</a>
                                 <a href='ogrenci_duzenle.php?id={$ogrenci['id']}' class='btn btn-warning btn-sm'><i class='bi bi-pencil-square'></i> Düzenle</a>
-                                <a href='ogrenci_sil.php?id={$ogrenci['id']}' class='btn btn-danger btn-sm'><i class='bi bi-trash'></i> Sil</a>
+                                <a href='ogrenci_sil.php?id={$ogrenci['id']}' class='btn btn-danger btn-sm' onclick="return confirm('Bu öğrenciyi silmek istediğinizden emin misiniz?');"><i class='bi bi-trash'></i> Sil</a>
                             </td>
                         </tr>";
                 }
